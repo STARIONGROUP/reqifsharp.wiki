@@ -38,7 +38,7 @@ dotnet pack --version-suffix "rcxy" -c Debug
 In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
 
 ```
-dotnet push CDP4Common-CE.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
+dotnet push reqifsharp.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
 ```
 
 ### release
@@ -46,12 +46,12 @@ dotnet push CDP4Common-CE.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget
 First `clean` the solution and then `pack`. The pack command will build and create the nugets. The `--include-source` parameter is used to add the symbols and the source code to a specific **symbols** nuget. The **symbols** nuget will automatically be pushed to https://nuget.smbsrc.net.
 
 ```
-dotnet clean -c ReleaseReqIFSharp.sln
+dotnet clean -c Release ReqIFSharp.sln
 dotnet pack -c Release ReqIFSharp.sln
 ```
 
 In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
 
 ```
-nuget push CDP4Common-CE.MAJOR.MINOR.PATCH.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
+nuget push reqifsharp.MAJOR.MINOR.PATCH.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
 ```

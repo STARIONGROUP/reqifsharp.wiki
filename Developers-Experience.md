@@ -2,7 +2,7 @@ We welcome contributions to the ReqIFSharp Codebase, Please read the [Contributi
 
 ## Tickets, Documentation and Code Review
 
-GitHub is used as source repository, for ticketing to report [issues](https://github.com/RHEAGROUP/reqifsharp/issues) as well as for [[documentation|Documentation]], to plan work in sprints and to perform Code Reviews using GitHub PR's.
+GitHub is used as source repository, for ticketing to report [issues](https://github.com/RHEAGROUP/reqifsharp/issues), to plan work in sprints and to perform Code Reviews using GitHub PR's.
 
 ## IDE
 
