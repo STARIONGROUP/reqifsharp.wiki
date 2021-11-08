@@ -11,10 +11,22 @@ The solution contains a .DotSettings file that contains the core developer team'
 
 In order to get started with ReqIFSharp development, [download VS2019](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=16) and open the .sln file to load all the projects.
 
-## Continous Integration
+## Continuous Integration
 
-> MORE INFORMATION COMING SOON
+[GitHub actions](https://github.com/RHEAGROUP/reqifsharp/actions) are used to perform Continuous Integration:
+  - CodeQL: semantic code analysis to find security vulnerabilities.
+  - Build & Test & SonarQube: build, unit test/coverage, [SonarQube Quality analysis](https://sonarcloud.io/project/overview?id=RHEAGROUP_reqifsharp)
 
 ## SonarQube Status:
 
-> MORE INFORMATION COMING SOON
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_reqifsharp&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_reqifsharp)
+[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_reqifsharp&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_reqifsharp)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_reqifsharp&metric=coverage)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_reqifsharp)
+[![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_reqifsharp&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_reqifsharp)
+[![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_reqifsharp&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_reqifsharp)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_reqifsharp&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_reqifsharp)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_reqifsharp&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_reqifsharp)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_reqifsharp&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_reqifsharp)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_reqifsharp&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_reqifsharp)
+[![Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_reqifsharp&metric=sqale_index)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_reqifsharp)
+[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_reqifsharp&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_reqifsharp)
