@@ -53,5 +53,5 @@ dotnet pack -c Release ReqIFSharp.sln
 In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
 
 ```
-nuget push reqifsharp.MAJOR.MINOR.PATCH.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
+dotnet nuget push reqifsharp.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
 ```
