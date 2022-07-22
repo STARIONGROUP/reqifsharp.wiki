@@ -1,6 +1,18 @@
 ## Deserialization
 
-An existing ReqIF document can be deserialized to an object graph using the `ReqIFDeserializer` class that implements the `IReqIFDeserializer` interface. The `IReqIFDeserializer` interface exposes one method, the Deserialize method. The Deserialize method returns a ReqIF object that is the root node of a ReqIF document. The following code snippet demonstrates how to deserialize a ReqIF document without XML schema validation. 
+An existing ReqIF document can be deserialized to an object graph using the `ReqIFDeserializer` class that implements the `IReqIFDeserializer` interface. The `IReqIFDeserializer` interface exposes 4 Deserialze methods:
+
+```
+  IEnumerable<ReqIF> Deserialize(string fileUri, bool validate = false, ValidationEventHandler validationEventHandler = null); 
+
+  IEnumerable<ReqIF> Deserialize(Stream stream, SupportedFileExtensionKind fileExtensionKind, bool validate = false, ValidationEventHandler validationEventHandler = null);
+
+  Task<IEnumerable<ReqIF>> DeserializeAsync(string fileUri, CancellationToken token, bool validate = false, ValidationEventHandler validationEventHandler = null);
+
+  Task<IEnumerable<ReqIF>> DeserializeAsync(Stream stream, SupportedFileExtensionKind fileExtensionKind, CancellationToken token, bool validate = false, ValidationEventHandler validationEventHandler = null);
+``` 
+
+The Deserialize method returns an `IEnumerable<ReqIF>`. The `ReqIF` object that is the root node of a ReqIF document. The following code snippet demonstrates how to deserialize a ReqIF document without XML schema validation. 
 
 ```
 public void Deserialize()
@@ -20,7 +32,7 @@ public void Deserialize()
 {
     var path = "some-file-path.reqif";                        
     var deserializer = new ReqIFDeserializer();
-    var reqif = deserializer.Deserialize(path, true, this.ValidationEventHandler);
+    var reqif = deserializer.Deserialize(path, true, this.ValidationEventHandler).Single();;
     var header = reqif.TheHeader.FirstOrDefault();;
     var content = reqif.CoreContent.FirstOrDefault();
 }
@@ -31,15 +43,29 @@ public void ValidationEventHandler(object sender, ValidationEventArgs validation
 }
 ```
 
+>NOTE: The deserializer supports the following input file extenions: .reqif, .reqifz, .zip
+
 ## Serialization
 
-The `ReqIFSerializer` class that implements the `IReqIFSerializer` interface is used to serialize a requirements specification to a reqif document. A ReqIF object, and it's content, can be constructed using the ReqIFSharp library. The following snippet demonstrates how this can be achieved.
+The `ReqIFSerializer` class that implements the `IReqIFSerializer` interface is used to serialize a requirements specification to a reqif document. A ReqIF object, and it's content, can be constructed using the ReqIFSharp library. The `IReqIFSerializer` interface exposes 4 Deserialze methods:
+
+```
+  void Serialize(IEnumerable<ReqIF> reqIfs, string fileUri);
+
+  void Serialize(IEnumerable<ReqIF> reqifs, Stream stream, SupportedFileExtensionKind fileExtensionKind);
+
+  Task SerializeAsync(IEnumerable<ReqIF> reqIfs, string fileUri, CancellationToken token);
+
+  Task SerializeAsync(IEnumerable<ReqIF> reqIfs, Stream stream, SupportedFileExtensionKind fileExtensionKind, CancellationToken token);
+```
+
+The following snippet demonstrates how serialization to a .reqif file can be achieved:
 
 ```
 public void Serialize()
 {
     var reqif = new ReqIF();
-    this.reqIF.Lang = "en";
+    reqIF.Lang = "en";
 
     var header = new ReqIFHeader()
     {
@@ -53,13 +79,17 @@ public void Serialize()
         Title = "this is a title"
     };
 
-    this.reqIF.TheHeader.Add(header);
+    reqIF.TheHeader.Add(header);
 
     var reqIfContent = new ReqIFContent();
-    this.reqIF.CoreContent.Add(reqIfContent);
+    reqIF.CoreContent.Add(reqIfContent);
+
+    var reqifs = new List<ReqIF> { reqIF };
 
     var resultFileUri = "some-file-path.reqif";
-    var serializer = new ReqIFSerializer(false);
-    serializer.Serialize(this.reqIF, resultFileUri , null);
+    var serializer = new ReqIFSerializer();
+    serializer.Serialize(reqifs, resultFileUri);
 }
 ```
+
+>NOTE: The serializer supports the following output file extenions: .reqif, .reqifz, .zip
