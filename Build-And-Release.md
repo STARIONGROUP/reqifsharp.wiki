@@ -1,11 +1,11 @@
 ## Development Environment
 
-ReqIFSharp is developed using Visual Studio 2019.
+ReqIFSharp is developed using Visual Studio 2022.
 
 The following tools are used by the RHEA development team:
 
-  - Visual Studio 2019 Professional (Community Edtion will work as well)
-  - Resharper Ultimate 2019.3 or later
+  - Visual Studio 2022 Professional (Community Edtion will work as well)
+  - Resharper Ultimate 2022.1.2 or later
   - Git Extensions
 
 ## Build
@@ -38,7 +38,7 @@ dotnet pack --version-suffix "rcxy" -c Debug
 In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
 
 ```
-dotnet push reqifsharp.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
+dotnet nuget push reqifsharp.MAJOR.MINOR.PATCH-rcxy.nupkg --source https://api.nuget.org/v3/index.json --api-key "your-api-key"
 ```
 
 ### release
@@ -53,5 +53,5 @@ dotnet pack -c Release ReqIFSharp.sln
 In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
 
 ```
-dotnet nuget push reqifsharp.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
+dotnet nuget push reqifsharp.MAJOR.MINOR.PATCH.nupkg --source https://api.nuget.org/v3/index.json --api-key "your-api-key"
 ```
