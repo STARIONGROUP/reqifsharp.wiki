@@ -19,9 +19,9 @@ public void Deserialize()
 {
     var path = "some-file-path.reqif";                        
     var deserializer = new ReqIFDeserializer();
-    var reqif = deserializer.Deserialize(path).Single();
-    var header = reqif.TheHeader.FirstOrDefault();;
-    var content = reqif.CoreContent.FirstOrDefault();
+    var reqif = deserializer.Deserialize(path).First();
+    var header = reqif.TheHeader;
+    var content = reqif.CoreContent;
 }
 ```
 
@@ -79,10 +79,10 @@ public void Serialize()
         Title = "this is a title"
     };
 
-    reqIF.TheHeader.Add(header);
+    reqIF.TheHeader = header;
 
     var reqIfContent = new ReqIFContent();
-    reqIF.CoreContent.Add(reqIfContent);
+    reqIF.CoreContent = reqIfContent;
 
     var reqifs = new List<ReqIF> { reqIF };
 
