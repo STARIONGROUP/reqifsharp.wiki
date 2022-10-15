@@ -32,9 +32,9 @@ public void Deserialize()
 {
     var path = "some-file-path.reqif";                        
     var deserializer = new ReqIFDeserializer();
-    var reqif = deserializer.Deserialize(path, true, this.ValidationEventHandler).Single();;
-    var header = reqif.TheHeader.FirstOrDefault();;
-    var content = reqif.CoreContent.FirstOrDefault();
+    var reqif = deserializer.Deserialize(path, true, this.ValidationEventHandler).First();;
+    var header = reqif.TheHeader;
+    var content = reqif.CoreContent;
 }
 
 public void ValidationEventHandler(object sender, ValidationEventArgs validationEventArgs)
