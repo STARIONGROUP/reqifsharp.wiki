@@ -47,11 +47,12 @@ First `clean` the solution and then `pack`. The pack command will build and crea
 
 ```
 dotnet clean -c Release ReqIFSharp.sln
-dotnet pack -c Release ReqIFSharp.sln
+dotnet pack --include-source -c Release ReqIFSharp.sln -0 .
 ```
 
 In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
 
 ```
 dotnet nuget push reqifsharp.MAJOR.MINOR.PATCH.nupkg --source https://api.nuget.org/v3/index.json --api-key "your-api-key"
+dotnet nuget push reqifsharp.Extensions.MAJOR.MINOR.PATCH.nupkg --source https://api.nuget.org/v3/index.json --api-key "your-api-key"
 ```
