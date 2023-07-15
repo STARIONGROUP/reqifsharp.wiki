@@ -47,7 +47,7 @@ First `clean` the solution and then `pack`. The pack command will build and crea
 
 ```
 dotnet clean -c Release ReqIFSharp.sln
-dotnet pack --include-source -c Release ReqIFSharp.sln -0 .
+dotnet pack --include-source -c Release ReqIFSharp.sln -o .
 ```
 
 In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
