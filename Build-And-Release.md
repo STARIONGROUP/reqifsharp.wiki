@@ -2,7 +2,7 @@
 
 ReqIFSharp is developed using Visual Studio 2022.
 
-The following tools are used by the RHEA development team:
+The following tools are used by the Starion Group development team:
 
   - Visual Studio 2022 Professional (Community Edtion will work as well)
   - Resharper Ultimate 2022.1.2 or later
