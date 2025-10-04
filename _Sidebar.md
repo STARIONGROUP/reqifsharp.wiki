@@ -3,6 +3,7 @@
 1. [[Development Environment|Development-Environment]]
 1. [[Developers Experience|Developers-Experience]]
 1. [[Quick Start|Quick-Start]]
+1. [[SBOM]]
 
 ## ReqIFSharp Users
 1. [[Users]]
