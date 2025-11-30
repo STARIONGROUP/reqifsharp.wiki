@@ -18,7 +18,7 @@ The ReqIFSharp solution contains two *build* configurations:
 
 ## Release
 
-The reqifsharp libraries are released as nuget packages on https://nuget.org. The release process is automated with a Github Action that is invoked manualy and is provided the version number: https://github.com/STARIONGROUP/reqifsharp/actions/workflows/release.yml
+The reqifsharp libraries are released as nuget packages on https://nuget.org. The release process is automated with a Github Action that is invoked manually and is provided the version number: https://github.com/STARIONGROUP/reqifsharp/actions/workflows/release.yml
 
 Before a release can be made, the following steps shall be followed and executed:
 
@@ -29,4 +29,4 @@ Before a release can be made, the following steps shall be followed and executed
 Execute the [release action](https://github.com/STARIONGROUP/reqifsharp/actions/workflows/release.yml) once this has completed do the following steps
 
   1. Via the GitHub web-ui, update the `draft release`. The description includes the contents of the <PackageReleaseNotes> for each project in the solution
-  1. rebase **master** from **development**
+  1. rebase **master** from **development** and push to remote
