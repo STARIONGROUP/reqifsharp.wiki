@@ -24,7 +24,6 @@ Before a release can be made, the following steps shall be followed and executed
 
   1. Run all unit tests and verify that they pass (with the exception of those tests that may need a running server)
   1. Make sure the version numbers of the projects are incremented when things have changed; the project makes use of [SEMVER](https://semver.org/).
-To bump all versions at once, uses the _versionBump.sh_ script (usage: ./versionBump.sh x.y.z)
   1. Update the <PackageReleaseNotes> in the .csproj files; this will be visible on https://nuget.org and the content will be used to create a draft release note when invoking the [release Github Action](https://github.com/STARIONGROUP/reqifsharp/actions/workflows/release.yml)
 
 Execute the [release action](https://github.com/STARIONGROUP/reqifsharp/actions/workflows/release.yml) once this has completed do the following steps
