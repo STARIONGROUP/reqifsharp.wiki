@@ -6,10 +6,7 @@ GitHub is used as source repository, for ticketing to report [issues](https://gi
 
 ## IDE
 
-The core development team of the ReqIFSharp makes use of **Visual Studio 2022**, the community edition can be downloaded [here](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=17). We make use of [Jetbrains Resharper Ultimate](https://www.jetbrains.com/dotnet/) to make our developer lives easier.
-The solution contains a .DotSettings file that contains the core developer team's preferred Resharper code styles and formats.
-
-In order to get started with ReqIFSharp development, [download VS2022](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=17) and open the .sln file to load all the projects.
+The core development team of the ReqIFSharp makes use of **Jetbrains Rider**. The solution contains a .DotSettings file that contains the core developer team's preferred Resharper code styles and formats.
 
 ## Continuous Integration
 

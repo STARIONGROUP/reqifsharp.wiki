@@ -1,12 +1,10 @@
 ## Development Environment
 
-ReqIFSharp is developed using Visual Studio 2022 and Jetbrains Rider.
+ReqIFSharp is developed using Jetbrains Rider.
 
 The following tools are used by the Starion Group development team:
 
-  - Visual Studio 2022 Professional (Community Edtion will work as well)
   - Jetbrains Rider
-  - Jetbrains Resharper Ultimate 2022.1.2 or later
   - Git Extensions
 
 ## Build
